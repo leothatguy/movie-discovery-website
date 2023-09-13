@@ -12,7 +12,6 @@ dist
 dist-ssr
 *.local
 .env
-package-lock.json
 
 # Editor directories and files
 .vscode/*
@@ -24,3 +23,5 @@ package-lock.json
 *.njsproj
 *.sln
 *.sw?
+temp_auto_push.bat
+temp_interactive_push.bat
